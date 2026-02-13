@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>EMBEGE - Makan Bergizi Gratis</title>
+<script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-black text-white transition-all duration-500" id="body">
+
+<!-- NAV -->
+<nav class="flex justify-between items-center p-6 max-w-6xl mx-auto">
+  <div class="flex items-center gap-3">
+    <img src="logo.png" class="w-12 rounded-xl">
+    <h1 class="font-bold text-xl">$EMBEGE</h1>
+  </div>
+
+  <div class="flex gap-4">
+    <button onclick="toggleMode()" class="px-4 py-2 bg-gray-800 rounded-xl">
+      Toggle Mode
+    </button>
+    <button onclick="connectWallet()" class="px-5 py-2 bg-orange-500 rounded-xl font-bold">
+      Connect Wallet
+    </button>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="text-center py-20 px-6">
+  <img src="logo.png" class="mx-auto w-48 animate-bounce rounded-2xl shadow-2xl">
+
+  <h2 class="text-5xl font-extrabold mt-8">
+    Makan Bergizi Gratis
+  </h2>
+
+  <p class="mt-4 text-xl max-w-2xl mx-auto opacity-80">
+    The viral Indonesian nutrition movement powered by blockchain.
+    Community-driven. Transparent. Meme-ready.
+  </p>
+
+  <div class="mt-8 flex justify-center gap-4">
+    <button class="bg-green-500 px-6 py-3 rounded-xl font-bold hover:scale-105 transition">
+      Buy EMBEGE
+    </button>
+  </div>
+</section>
+
+<!-- TOKENOMICS -->
+<section class="py-20 px-6 text-center">
+  <h3 class="text-3xl font-bold mb-10">Tokenomics</h3>
+
+  <div class="grid md:grid-cols-4 gap-6 max-w-5xl mx-auto">
+    <div class="bg-orange-500 p-6 rounded-xl">
+      <h4 class="font-bold text-xl">Total Supply</h4>
+      <p>20,000,000 EMBEGE</p>
+    </div>
+
+    <div class="bg-green-500 p-6 rounded-xl">
+      <h4 class="font-bold text-xl">Community</h4>
+      <p>50%</p>
+    </div>
+
+    <div class="bg-blue-500 p-6 rounded-xl">
+      <h4 class="font-bold text-xl">Liquidity</h4>
+      <p>30%</p>
+    </div>
+
+    <div class="bg-purple-500 p-6 rounded-xl">
+      <h4 class="font-bold text-xl">Development</h4>
+      <p>20%</p>
+    </div>
+  </div>
+</section>
+
+<!-- ROADMAP -->
+<section class="py-20 px-6">
+  <h3 class="text-3xl font-bold text-center mb-10">Roadmap</h3>
+
+  <div class="max-w-3xl mx-auto space-y-6">
+    <div class="border-l-4 border-orange-500 pl-6">
+      <h4 class="font-bold">Phase 1</h4>
+      <p>Launch & Meme Campaign</p>
+    </div>
+
+    <div class="border-l-4 border-green-500 pl-6">
+      <h4 class="font-bold">Phase 2</h4>
+      <p>DEX Listing & Growth</p>
+    </div>
+
+    <div class="border-l-4 border-blue-500 pl-6">
+      <h4 class="font-bold">Phase 3</h4>
+      <p>Staking & DAO Governance</p>
+    </div>
+  </div>
+</section>
+
+<footer class="text-center py-10 border-t border-gray-700">
+  © 2026 EMBEGE
+</footer>
+
+<script>
+function toggleMode(){
+  document.getElementById("body").classList.toggle("bg-white");
+  document.getElementById("body").classList.toggle("text-black");
+}
+
+async function connectWallet(){
+  if (window.ethereum) {
+    await window.ethereum.request({ method: "eth_requestAccounts" });
+    alert("Wallet Connected!");
+  } else {
+    alert("Install MetaMask!");
+  }
+}
+</script>
+
+</body>
+</html>
